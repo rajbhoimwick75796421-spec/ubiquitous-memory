@@ -1,0 +1,11 @@
+import telebot
+
+# মহারাজ, এটি আপনার নতুন সুরক্ষিত সার্ভারের জন্য আপডেট করা কোড
+TOKEN = '8584339798:AAF24mpqXXS1_2RclAByA9vAis9W7u07_v0'
+bot = telebot.TeleBot(TOKEN)
+
+@bot.message_handler(commands=['start'])
+def send_welcome(message):
+    bot.reply_to(message, "Your Empire is now Online, Maharaj!\nNumber Stealth Mode: ACTIVE 🛡️")
+
+bot.polling()
